@@ -65,7 +65,7 @@ const AuvoDashboard = () => {
           </div>
           <div>
             <h1 className="text-2xl font-black tracking-tighter text-white">AUVO <span className="text-blue-500">SYSTEMS</span></h1>
-            <p className="text-[10px] text-blue-400/60 uppercase tracking-[0.2em]">Threat Intelligence Interface v2.4</p>
+            
           </div>
         </div>
         <div className="hidden md:flex gap-6 text-[10px] uppercase tracking-widest text-blue-400/40">
